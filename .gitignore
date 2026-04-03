@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+
+model/emotion_model.h5
+
+data/logs.csv
+
+node_modules/
+
+*.zip
